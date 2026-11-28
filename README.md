@@ -41,16 +41,16 @@
 ### 기술
 
 **프론트엔드**<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,threejs&theme=dark"><img src="https://skillicons.dev/icons?i=react,nextjs,ts,threejs&theme=light" alt="react,nextjs,ts,threejs"></picture>
+![react,nextjs,ts,threejs](https://skillicons.dev/icons?i=react,nextjs,ts,threejs&theme=light#gh-light-mode-only)![react,nextjs,ts,threejs](https://skillicons.dev/icons?i=react,nextjs,ts,threejs&theme=dark#gh-dark-mode-only)
 
 **백엔드**<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=express,nestjs,mongodb,mysql&theme=dark"><img src="https://skillicons.dev/icons?i=express,nestjs,mongodb,mysql&theme=light" alt="express,nestjs,mongodb,mysql"></picture>
+![express,nestjs,mongodb,mysql](https://skillicons.dev/icons?i=express,nestjs,mongodb,mysql&theme=light#gh-light-mode-only)![express,nestjs,mongodb,mysql](https://skillicons.dev/icons?i=express,nestjs,mongodb,mysql&theme=dark#gh-dark-mode-only)
 
 **인프라**<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,githubactions,aws,oracle,vercel&theme=dark"><img src="https://skillicons.dev/icons?i=docker,githubactions,aws,oracle,vercel&theme=light" alt="docker,githubactions,aws,oracle,vercel"></picture>
+![docker,githubactions,aws,oracle,vercel](https://skillicons.dev/icons?i=docker,githubactions,aws,oracle,vercel&theme=light#gh-light-mode-only)![docker,githubactions,aws,oracle,vercel](https://skillicons.dev/icons?i=docker,githubactions,aws,oracle,vercel&theme=dark#gh-dark-mode-only)
 
 **디자인**<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma,storybook&theme=dark"><img src="https://skillicons.dev/icons?i=figma,storybook&theme=light" alt="figma,storybook"></picture>
+![figma,storybook](https://skillicons.dev/icons?i=figma,storybook&theme=light#gh-light-mode-only)![figma,storybook](https://skillicons.dev/icons?i=figma,storybook&theme=dark#gh-dark-mode-only)
 
 ### 연락
 

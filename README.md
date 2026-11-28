@@ -1,12 +1,10 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:374151&height=170&text=%EA%B9%80%EC%9E%AC%EC%A4%80&fontColor=ffffff&fontSize=46&fontAlignY=42&desc=%EC%B0%BD%EC%9E%91%EC%9E%90%EC%9D%98%20%EB%B6%88%ED%8E%B8%EC%9D%84%20%EA%B2%AA%EC%96%B4%20%EB%B3%B8%20%EA%B0%9C%EB%B0%9C%EC%9E%90&descSize=18&descAlignY=68" width="100%" alt="김재준 · 창작자의 불편을 겪어 본 개발자">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:374151&height=170&text=%EC%B0%BD%EC%9E%91%EC%9E%90%EC%9D%98%20%EB%B6%88%ED%8E%B8%EC%9D%84%20%EA%B2%AA%EC%96%B4%20%EB%B3%B8%20%EA%B0%9C%EB%B0%9C%EC%9E%90&fontColor=ffffff&fontSize=34&fontAlignY=44&desc=%EB%B6%80%EB%94%AA%ED%9E%8C%20%EB%AC%B8%EC%A0%9C%EB%A5%BC%20%ED%95%A8%EA%BB%98%20%EC%93%B0%EB%8A%94%20%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A1%9C%20%EB%A7%8C%EB%93%AD%EB%8B%88%EB%8B%A4&descSize=17&descAlignY=68" width="100%" alt="창작자의 불편을 겪어 본 개발자">
 
 <p>
 <a href="https://www.kimsman.kr"><img src="https://img.shields.io/badge/%EC%9D%B4%EB%A0%A5%EC%84%9C-kimsman.kr-374151?style=flat-square&logo=googlechrome&logoColor=white" alt="이력서"></a>
 <a href="mailto:kimjaejun10@gmail.com"><img src="https://img.shields.io/badge/Email-kimjaejun10%40gmail.com-374151?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://www.kimsman.kr"><img src="https://img.shields.io/badge/AWS-Security%20Specialty-374151?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS"></a>
 </p>
-
-부딪힌 문제를 함께 쓰는 서비스로 만듭니다.
 
 아주대학교 디지털미디어학과에 다니고 있습니다. 2022년부터 코딩 교육 봉사 동아리 SWeat에서 초·고등학생에게 코딩을 가르치고 있습니다.
 

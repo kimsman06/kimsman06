@@ -40,12 +40,17 @@
 
 ### 기술
 
-| 분야 | |
-|---|---|
-| 프론트엔드 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,threejs&theme=dark"><img src="https://skillicons.dev/icons?i=react,nextjs,ts,threejs&theme=light" alt="react,nextjs,ts,threejs"></picture> |
-| 백엔드 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=express,nestjs,mongodb,mysql&theme=dark"><img src="https://skillicons.dev/icons?i=express,nestjs,mongodb,mysql&theme=light" alt="express,nestjs,mongodb,mysql"></picture> |
-| 인프라 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,githubactions,aws,oracle,vercel&theme=dark"><img src="https://skillicons.dev/icons?i=docker,githubactions,aws,oracle,vercel&theme=light" alt="docker,githubactions,aws,oracle,vercel"></picture> |
-| 디자인 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma,storybook&theme=dark"><img src="https://skillicons.dev/icons?i=figma,storybook&theme=light" alt="figma,storybook"></picture> |
+**프론트엔드**<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,threejs&theme=dark"><img src="https://skillicons.dev/icons?i=react,nextjs,ts,threejs&theme=light" alt="react,nextjs,ts,threejs"></picture>
+
+**백엔드**<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=express,nestjs,mongodb,mysql&theme=dark"><img src="https://skillicons.dev/icons?i=express,nestjs,mongodb,mysql&theme=light" alt="express,nestjs,mongodb,mysql"></picture>
+
+**인프라**<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,githubactions,aws,oracle,vercel&theme=dark"><img src="https://skillicons.dev/icons?i=docker,githubactions,aws,oracle,vercel&theme=light" alt="docker,githubactions,aws,oracle,vercel"></picture>
+
+**디자인**<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma,storybook&theme=dark"><img src="https://skillicons.dev/icons?i=figma,storybook&theme=light" alt="figma,storybook"></picture>
 
 ### 연락
 

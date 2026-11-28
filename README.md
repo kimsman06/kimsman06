@@ -1,33 +1,56 @@
-## 김재준
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:374151&height=170&text=%EA%B9%80%EC%9E%AC%EC%A4%80&fontColor=ffffff&fontSize=46&fontAlignY=42&desc=%EC%B0%BD%EC%9E%91%EC%9E%90%EC%9D%98%20%EB%B6%88%ED%8E%B8%EC%9D%84%20%EA%B2%AA%EC%96%B4%20%EB%B3%B8%20%EA%B0%9C%EB%B0%9C%EC%9E%90&descSize=18&descAlignY=68" width="100%" alt="김재준 · 창작자의 불편을 겪어 본 개발자">
 
-창작자의 불편을 겪어 본 개발자입니다. 부딪힌 문제를 함께 쓰는 서비스로 만듭니다.
+<p>
+<a href="https://www.kimsman.kr"><img src="https://img.shields.io/badge/%EC%9D%B4%EB%A0%A5%EC%84%9C-kimsman.kr-374151?style=flat-square&logo=googlechrome&logoColor=white" alt="이력서"></a>
+<a href="mailto:kimjaejun10@gmail.com"><img src="https://img.shields.io/badge/Email-kimjaejun10%40gmail.com-374151?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://www.kimsman.kr"><img src="https://img.shields.io/badge/AWS-Security%20Specialty-374151?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS"></a>
+</p>
+
+부딪힌 문제를 함께 쓰는 서비스로 만듭니다.
 
 아주대학교 디지털미디어학과에 다니고 있습니다. 2022년부터 코딩 교육 봉사 동아리 SWeat에서 초·고등학생에게 코딩을 가르치고 있습니다.
 
-이력서 → [www.kimsman.kr](https://www.kimsman.kr)
-
 ### 프로젝트
 
-**[D.V.D 영화제작 동아리 포트폴리오 웹서비스](https://dvdfilm.kro.kr)** · 2026 · 혼자 구축 · 운영 중\
-작품 기록이 Notion에만 있어 동아리 웹서비스를 만들었습니다. Next.js 화면과 NestJS API 서버를 Docker로 클라우드 VM에 올려 운영합니다.
-
-**[LumoStage 웹 조명 시뮬레이터](https://github.com/kimsman06/lumo-stage)** · 2025–2026 · 혼자 구축\
-고가의 조명 장비 없이 촬영 전에 조명 배치를 미리 볼 수 있는 브라우저 도구입니다. React와 Three.js로 만들었습니다.
-
-**[AIM AJOU 포트폴리오 서비스](https://github.com/ajou-industry-matching/aim-frontend)** · 2025– · 5인팀\
-SW 전공 학생과 산업체를 잇는 서비스입니다. Figma UI 설계, 디자인 시스템, 프론트엔드를 맡았습니다.
-
-**MCSS 이미지 보안성 검토 체계** · 2024 · 공군 해커톤 본선 진출 · 4인팀 팀장\
-사진 공개 전 보안성 검토를 AI로 돕는 체계입니다. 기획과 프론트엔드, 배포를 맡았습니다.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://dvdfilm.kro.kr"><img src="https://www.kimsman.kr/images/dvd.png" width="100%" alt="D.V.D 영화제작 동아리 포트폴리오 웹서비스"></a>
+<br><a href="https://dvdfilm.kro.kr"><b>D.V.D 영화제작 동아리 포트폴리오 웹서비스</b></a><br>
+<sub>2026 · 혼자 구축 · 운영 중</sub>
+<p>작품 기록이 Notion에만 있어 동아리 웹서비스를 만들었습니다. Next.js 화면과 NestJS API 서버를 Docker로 클라우드 VM에 올려 운영합니다.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/kimsman06/lumo-stage"><img src="https://www.kimsman.kr/images/lumostage.png" width="100%" alt="LumoStage 웹 조명 시뮬레이터"></a>
+<br><a href="https://github.com/kimsman06/lumo-stage"><b>LumoStage 웹 조명 시뮬레이터</b></a><br>
+<sub>2025–2026 · 혼자 구축</sub>
+<p>고가의 조명 장비 없이 촬영 전에 조명 배치를 미리 볼 수 있는 브라우저 도구입니다. React와 Three.js로 만들었습니다.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ajou-industry-matching/aim-frontend"><img src="https://www.kimsman.kr/images/aim.png" width="100%" alt="AIM AJOU 포트폴리오 서비스"></a>
+<br><a href="https://github.com/ajou-industry-matching/aim-frontend"><b>AIM AJOU 포트폴리오 서비스</b></a><br>
+<sub>2025– · 5인팀</sub>
+<p>SW 전공 학생과 산업체를 잇는 서비스입니다. Figma UI 설계, 디자인 시스템, 프론트엔드를 맡았습니다.</p>
+</td>
+<td width="50%" valign="top">
+<img src="https://www.kimsman.kr/images/mcss.png" width="100%" alt="MCSS 이미지 보안성 검토 체계">
+<br><b>MCSS 이미지 보안성 검토 체계</b><br>
+<sub>2024 · 공군 해커톤 본선 진출 · 4인팀 팀장</sub>
+<p>사진 공개 전 보안성 검토를 AI로 돕는 체계입니다. 기획과 프론트엔드, 배포를 맡았습니다.</p>
+</td>
+</tr>
+</table>
 
 ### 기술
 
-- 프론트엔드: React, Next.js, TypeScript, Three.js
-- 백엔드: Express, NestJS, MongoDB, MySQL
-- 인프라: Docker, GitHub Actions, AWS, Oracle Cloud, Vercel
-- 디자인: Figma, Storybook
-
-AWS Certified Security – Specialty (2026)
+| 분야 | |
+|---|---|
+| 프론트엔드 | <img src="https://skillicons.dev/icons?i=react,nextjs,ts,threejs&theme=light" alt="react,nextjs,ts,threejs"> |
+| 백엔드 | <img src="https://skillicons.dev/icons?i=express,nestjs,mongodb,mysql&theme=light" alt="express,nestjs,mongodb,mysql"> |
+| 인프라 | <img src="https://skillicons.dev/icons?i=docker,githubactions,aws,oracle,vercel&theme=light" alt="docker,githubactions,aws,oracle,vercel"> |
+| 디자인 | <img src="https://skillicons.dev/icons?i=figma,storybook&theme=light" alt="figma,storybook"> |
 
 ### 연락
 

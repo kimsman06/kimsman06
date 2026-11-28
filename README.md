@@ -41,16 +41,16 @@
 ### 기술
 
 **프론트엔드**<br>
-![react,nextjs,ts,threejs](https://skillicons.dev/icons?i=react,nextjs,ts,threejs&theme=light#gh-light-mode-only)![react,nextjs,ts,threejs](https://skillicons.dev/icons?i=react,nextjs,ts,threejs&theme=dark#gh-dark-mode-only)
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,threejs&theme=dark" alt="react,nextjs,ts,threejs">
 
 **백엔드**<br>
-![express,nestjs,mongodb,mysql](https://skillicons.dev/icons?i=express,nestjs,mongodb,mysql&theme=light#gh-light-mode-only)![express,nestjs,mongodb,mysql](https://skillicons.dev/icons?i=express,nestjs,mongodb,mysql&theme=dark#gh-dark-mode-only)
+<img src="https://skillicons.dev/icons?i=express,nestjs,mongodb,mysql&theme=dark" alt="express,nestjs,mongodb,mysql">
 
 **인프라**<br>
-![docker,githubactions,aws,oracle,vercel](https://skillicons.dev/icons?i=docker,githubactions,aws,oracle,vercel&theme=light#gh-light-mode-only)![docker,githubactions,aws,oracle,vercel](https://skillicons.dev/icons?i=docker,githubactions,aws,oracle,vercel&theme=dark#gh-dark-mode-only)
+<img src="https://skillicons.dev/icons?i=docker,githubactions,aws,vercel&theme=dark" alt="docker,githubactions,aws,vercel">
 
 **디자인**<br>
-![figma,storybook](https://skillicons.dev/icons?i=figma,storybook&theme=light#gh-light-mode-only)![figma,storybook](https://skillicons.dev/icons?i=figma,storybook&theme=dark#gh-dark-mode-only)
+<img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="figma">
 
 ### 연락
 
